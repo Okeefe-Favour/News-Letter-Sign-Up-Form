@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>News-letter Sign Up</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="overall-cont">
+      <div class="first-box">
+        <form id="form" novalidate>
+          <div class="first-text">
+            <h1>Stay Updated!</h1>
+            <p>Join 60,000+ products managers receiving monthly updates on</p>
+          </div>
+          <div class="text-options">
+            <div class="text-opt1">
+              <img src="./assets/images/icon-success.svg" alt="yeah" />
+              <p>Product discovery and building what matters</p>
+            </div>
+            <div class="text-opt2">
+              <img src="./assets/images/icon-success.svg" alt="yeaah" />
+              <p>Measuring to ensure updates are a success</p>
+            </div>
+            <div class="text-opt3">
+              <img src="./assets/images/icon-success.svg" alt="yeeah" />
+              <p>And much more.</p>
+            </div>
+          </div>
+          <div class="email-part">
+            <div class="flex">
+              <h1>Email address</h1>
+              <span id="error"></span>
+            </div>
+            <input type="email" id="emailInput" class="input" />
+            <button id="sub" class="btn">
+              Subscribe to monthly newsletter
+            </button>
+          </div>
+        </form>
+        <div class="second-box">
+          <img
+            src="./assets/images/illustration-sign-up-desktop.svg"
+            alt="hello"
+          />
+        </div>
+      </div>
+      <div class="thanks">
+        <div class="thanks-i">
+          <img src="./assets/images/icon-success.svg" alt="ok" srcset="" />
+        </div>
+        <h1>Thanks for subscribing!</h1>
+        <p>
+          A confirmation email has been sent <span id="emailSpan"></span>.
+          Please open it and click the button inside to confirm your
+          subscription.
+        </p>
+        <div class="set">
+          <button id="sup" class="btn1">Dismiss message</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
